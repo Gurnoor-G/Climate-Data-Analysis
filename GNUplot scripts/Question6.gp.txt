@@ -1,4 +1,0 @@
-set title 'Temperature Averages per Year ranging from 1760 - 2015'
-    set xlabel 'Years'
-    set ylabel 'Average Temps'
-    plot 'plot6.data' title 'Temperatures' with l
