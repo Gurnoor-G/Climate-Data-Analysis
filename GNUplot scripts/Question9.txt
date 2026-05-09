@@ -18,22 +18,22 @@ set yrange [0:20]
 set title 'Low Temperatures'
 set ylabel 'Temperature'
 set xlabel 'Century'
-plot 'plot9.data' using 0:4:($0+1):xtic(1) with boxes lc variable notitle
 
+plot 'plot9.data' using 0:4:($0+1):xtic(1) with boxes lc variable notitle
 
 # Plot for Average
 set title 'Average Temperatures'
 set ylabel 'Temperature'
 set xlabel 'Century'
-plot 'plot9.data' using 0:2:($0+1):xtic(1) with boxes lc variable notitle
 
+plot 'plot9.data' using 0:2:($0+1):xtic(1) with boxes lc variable notitle
 
 # Plot for High
 set title 'High Temperatures'
 set ylabel 'Temperature'
 set xlabel 'Century'
-plot 'plot9.data' using 0:3:($0+1):xtic(1) with boxes lc variable notitle
 
+plot 'plot9.data' using 0:3:($0+1):xtic(1) with boxes lc variable notitle
 
 # End of multiplot
 unset multiplot
