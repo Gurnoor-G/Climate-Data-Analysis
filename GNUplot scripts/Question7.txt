@@ -1,0 +1,6 @@
+set xrange [0:100]
+set xlabel "Year"
+set ylabel "Avg Temp"
+set title "Avg Land temp for 19th and 20th Century"
+
+plot 'plot7.data' using 1:2 title "19th Century" with lines linetype 1 lc rgb "red", 'plot7.data' using 1:3 title "20th Century" with lines linetype 2 lc rgb "blue
