@@ -1,0 +1,5 @@
+set style data errorbars
+    set xlabel "Month"
+    set ylabel "Temperature Uncertainty"
+    set title "Temperature Uncertainty by Month from 2000 - 2015"
+    plot 'plot10.data' using 1:2:3 title "Uncertainty"
